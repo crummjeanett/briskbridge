@@ -9,18 +9,6 @@ void alternate_sum() {
     (void)acc;
 }
 
-void fibonacci_sum() {
-    int f0 = 0, f1 = 1;
-    int acc = 0;
-    for (int i = 0; i < 10; ++i) {
-        acc += f0;
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)acc;
-}
-
 void leading_zeros() {
     unsigned int n = 0b000101u;
     int zeros = 0;
@@ -43,19 +31,14 @@ void sort_small() {
 }
 
 extern "C" int eager_maple();
-extern "C" void bright_beacon();
-extern "C" void sable_summit();
-extern "C" void prime_delta();
-extern "C" void vivid_summit();
+extern "C" void still_quartz();
+extern "C" void radiant_orbit();
 
 int main() {
     alternate_sum();
-    fibonacci_sum();
     leading_zeros();
     sort_small();
-    bright_beacon();
-    sable_summit();
-    prime_delta();
-    vivid_summit();
+    still_quartz();
+    radiant_orbit();
     return eager_maple();
 }
