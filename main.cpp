@@ -1,14 +1,6 @@
 #include <string>
 #include <vector>
 
-void alternate_sum() {
-    int acc = 0;
-    for (int i = 1; i <= 12; ++i) {
-        if (i % 2 == 0) acc += i; else acc -= i;
-    }
-    (void)acc;
-}
-
 void leading_zeros() {
     unsigned int n = 0b000101u;
     int zeros = 0;
@@ -37,18 +29,6 @@ void sum_evens() {
     (void)acc;
 }
 
-void fibonacci_sum() {
-    int f0 = 0, f1 = 1;
-    int acc = 0;
-    for (int i = 0; i < 10; ++i) {
-        acc += f0;
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)acc;
-}
-
 void arithmetic_sum() {
     int first = 3, diff = 4, count = 9;
     int last = first + diff * (count - 1);
@@ -69,19 +49,21 @@ void double_value() {
 }
 
 extern "C" int eager_maple();
-extern "C" void eager_spruce();
-extern "C" void cedar_thorn();
+extern "C" void quiet_harbor();
+extern "C" void lunar_cove();
+extern "C" void golden_meadow();
+extern "C" void subtle_delta();
 
 int main() {
-    alternate_sum();
     leading_zeros();
     sort_small();
     sum_evens();
-    fibonacci_sum();
     arithmetic_sum();
     small_factorial();
     double_value();
-    eager_spruce();
-    cedar_thorn();
+    quiet_harbor();
+    lunar_cove();
+    golden_meadow();
+    subtle_delta();
     return eager_maple();
 }
