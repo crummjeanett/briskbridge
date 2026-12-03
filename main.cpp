@@ -30,15 +30,38 @@ void sort_small() {
     (void)values[0];
 }
 
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
+void sum_evens() {
+    int values[5] = {2, 4, 6, 8, 10};
+    int acc = 0;
+    for (int i = 0; i < 5; ++i) acc += values[i];
+    (void)acc;
+}
+
 extern "C" int eager_maple();
-extern "C" void still_quartz();
-extern "C" void radiant_orbit();
+extern "C" void prime_crescent();
+extern "C" void eager_signal();
+extern "C" void brisk_thorn();
 
 int main() {
     alternate_sum();
     leading_zeros();
     sort_small();
-    still_quartz();
-    radiant_orbit();
+    fibonacci_sum();
+    sum_evens();
+    prime_crescent();
+    eager_signal();
+    brisk_thorn();
     return eager_maple();
 }
