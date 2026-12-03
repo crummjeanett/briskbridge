@@ -56,11 +56,21 @@ void arithmetic_sum() {
     (void)total;
 }
 
+void small_factorial() {
+    int result = 1;
+    for (int i = 1; i <= 6; ++i) result *= i;
+    (void)result;
+}
+
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
 extern "C" int eager_maple();
-extern "C" void amber_grove();
-extern "C" void mellow_harbor();
-extern "C" void prime_prism();
-extern "C" void still_prism();
+extern "C" void eager_spruce();
+extern "C" void cedar_thorn();
 
 int main() {
     alternate_sum();
@@ -69,9 +79,9 @@ int main() {
     sum_evens();
     fibonacci_sum();
     arithmetic_sum();
-    amber_grove();
-    mellow_harbor();
-    prime_prism();
-    still_prism();
+    small_factorial();
+    double_value();
+    eager_spruce();
+    cedar_thorn();
     return eager_maple();
 }
